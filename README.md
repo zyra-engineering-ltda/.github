@@ -1,9 +1,5 @@
 <!-- Zyra Engineering Organization README -->
 
-<p align="center">
-  <img src="https://zyra-engineering-ltda.github.io/watch-doggo/favicon-512x512.png" width="120" height="120" alt="Zyra Engineering Logo">
-</p>
-
 <h1 align="center">Zyra Engineering LLC</h1>
 
 <p align="center">
@@ -87,7 +83,7 @@ Thanks to the open-source community and early testers who help Zyra projects rea
 | Repository                                                              | Description                                            |
 | ----------------------------------------------------------------------- | ------------------------------------------------------ |
 | [**Watch-Doggo**](https://github.com/zyra-engineering-ltda/watch-doggo) | Lightweight service-monitor built with Flask.          |
-| *(more coming soon)*                                                    | CapyStack / AI Qualifier / Gunslinger Creed Automation |
+| *(more coming soon)*                                                    | CapyStack
 
 ---
 
